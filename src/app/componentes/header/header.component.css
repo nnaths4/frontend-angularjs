@@ -1,0 +1,58 @@
+.encabezado {
+  background: #f79ac0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Navegación */
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Hover moderno */
+nav a:hover {
+  background-color: #c2185b;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Estado activo */
+.activo {
+  background-color: #c2185b;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Ajuste para pantallas pequeñas */
+@media (max-width: 768px) {
+  .encabezado {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    padding: 10px 18px;
+  }
+}

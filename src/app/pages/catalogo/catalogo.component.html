@@ -1,0 +1,38 @@
+<!-- === Imagen superior con degradado y título === -->
+<div class="encabezado-catalogo">
+  <div class="overlay">
+    <h1>Catálogo de productos</h1>
+  </div>
+</div>
+
+<!-- === Contenido principal con menú lateral y productos === -->
+<div class="contenido-catalogo">
+  <!-- === Menú lateral === -->
+  <aside class="menu-lateral">
+    <h2>Categorías</h2>
+    <ul>
+      <li 
+        *ngFor="let categoria of categorias"
+        (click)="filtrarPorCategoria(categoria.id)"
+        [class.activo]="categoria.id === categoriaSeleccionada"
+        >
+        {{ categoria.nombre }}
+      </li>
+
+    </ul>
+  </aside>
+
+  <!-- === Lista de productos === -->
+  <section class="lista-productos">
+  <div *ngFor="let producto of productos" class="producto">
+
+    <div class="imagen-producto"
+         [style.background-image]="'url(/assets/' + producto.id_producto + '.jpg)'">
+    </div>
+
+    <h3>{{ producto.nombre_producto }}</h3>
+    <p>{{ producto.descripcion }}</p>
+    <p><strong>$ {{ producto.precio_venta }}</strong></p>
+    <button (click)="agregarAlCarrito(producto)">Agregar al carrito</button>
+  </div>
+</section>

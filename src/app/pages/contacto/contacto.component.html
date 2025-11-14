@@ -1,0 +1,51 @@
+<!-- === Imagen superior con degradado y título === -->
+<div class="encabezado-catalogo">
+  <div class="overlay">
+    <h1>Contáctanos</h1>
+  </div>
+</div>
+
+<section class="contacto-container">
+
+  <!-- IZQUIERDA: FORMULARIO -->
+  <div class="formulario">
+    <h2>Contáctanos</h2>
+
+    <div class="campo">
+      <label>Nombre:</label>
+      <input type="text" [(ngModel)]="nombre">
+    </div>
+
+    <div class="campo">
+      <label>Correo:</label>
+      <input type="email" [(ngModel)]="correo">
+    </div>
+
+    <div class="campo">
+      <label>Mensaje:</label>
+      <textarea rows="5" [(ngModel)]="mensaje"></textarea>
+    </div>
+
+    <button (click)="enviarFormulario()">Enviar mensaje</button>
+  </div>
+
+  <!-- DERECHA: INFORMACIÓN -->
+  <div class="info">
+
+    <!-- Redes sociales -->
+    <div class="redes">
+      <a href="#" target="_blank">Instagram</a>
+      <a href="#" target="_blank">TikTok</a>
+      <a href="#" target="_blank">Facebook</a>
+    </div>
+
+    <!-- Logo -->
+    <img src="/assets/logo.png" class="logo-tiempo">
+
+    <!-- Ubicación -->
+    <p class="ubicacion">
+      Somos una tienda virtual ubicada en Cali, Colombia 🌸
+    </p>
+  </div>
+
+</section>

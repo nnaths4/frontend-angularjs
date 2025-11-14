@@ -1,0 +1,128 @@
+/* === Imagen superior con degradado y título === */
+.encabezado-catalogo {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  background-image: url('/assets/textura.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.encabezado-catalogo::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 60%;
+  background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.8));
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay h1 {
+  color: #000000;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.titulo {
+  text-align: center;
+  margin: 20px 0;
+  color: #c2185b;
+}
+
+/* Contenedor dos columnas */
+.carrito-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* Lista productos */
+.item {
+  display: flex;
+  gap: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.item img {
+  width: 140px;
+  height: 140px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.item button {
+  background-color: #c2185b;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.item button:hover {
+  background-color: #e85b91;
+}
+
+/* Resumen derecha */
+.resumen {
+  background: #fff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.resumen h2 {
+  color: #c2185b;
+  margin-bottom: 10px;
+}
+
+.valor {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.pago {
+  width: 100%;
+  background-color: #c2185b;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pago:hover {
+  background-color: #e85b91;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .carrito-container {
+    grid-template-columns: 1fr;
+  }
+}

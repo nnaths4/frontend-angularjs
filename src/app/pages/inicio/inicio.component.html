@@ -1,0 +1,27 @@
+<!-- ===== Encabezado ===== -->
+<header class="encabezado-catalogo">
+  <h1>OK, But Skincare</h1>
+  <button (click)="irCatalogo()">Ir al catálogo</button>
+</header>
+
+<!-- ===== Productos destacados ===== -->
+<section class="destacados">
+  <h2>Más vendidos</h2>
+
+  <div class="lista-destacados">
+    <div class="tarjeta" *ngFor="let p of productosDestacados">
+      <img [src]="'/assets/' + p.id_producto + '.jpg'"
+           alt="{{ p.nombre_producto }}"
+           (error)="p.imagenError = true">
+
+      <h3>{{ p.nombre_producto }}</h3>
+      <p>{{ p.descripcion }}</p>
+      <button>Ver más</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <p>OK, But Skincare — 2025</p>
+</footer>

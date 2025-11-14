@@ -1,0 +1,71 @@
+:root {
+  --color-fondo: #fff8fc;
+  --color-principal: #e9a3b8;
+  --color-secundario: #ffdce4;
+  --color-texto: #3a3a3a;
+  --color-gris: #8a8a8a;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+/* Encabezado */
+header {
+  background: linear-gradient(90deg, var(--color-principal), var(--color-secundario));
+  color: white;
+  text-align: center;
+  padding: 1.2rem 0;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+/* Contenedor general */
+main {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Tarjetas de producto */
+.producto-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.producto-card:hover {
+  transform: scale(1.02);
+}
+
+.producto-card img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.producto-card h3 {
+  color: var(--color-principal);
+  margin: 0.8rem 0;
+}
+
+.boton-principal {
+  background-color: var(--color-principal);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.boton-principal:hover {
+  background-color: #d0849f;
+}
